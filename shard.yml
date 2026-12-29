@@ -1,0 +1,10 @@
+name: ara5923
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Farm Animals Guide — Guide to feeding and rotational grazing (ARA 5923, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5923:
+    main: src/main.cr
